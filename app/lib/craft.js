@@ -68,7 +68,8 @@ export function stepCraft(craft, dt) {
   const pitch = (k.KeyI ? 1 : 0) - (k.KeyK ? 1 : 0);
   craft.yaw += yaw * 1.4 * dt;
   craft.pitch = Math.max(-0.8, Math.min(0.8, craft.pitch + pitch * 0.9 * dt));
-  craft.speed = THREE.MathUtils.damp(craft.speed, thrust * 12, 4, dt);
+  const want = thrust * 12;
+  craft.speed += (want - craft.speed) * Math.min(1, 4 * dt);
   craft.root.rotation.order = "YXZ";
   craft.root.rotation.y = craft.yaw;
   craft.root.rotation.x = craft.pitch;

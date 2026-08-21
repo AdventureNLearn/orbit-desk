@@ -66,7 +66,21 @@
   </section>
   <div id="peek" class="glass is-off" aria-label="Hover"></div>
   <div id="fail" class="glass"></div>
+  <script>
+    function showBoot(msg) {
+      var s = document.getElementById("status");
+      var f = document.getElementById("fail");
+      if (s) s.textContent = msg;
+      if (f) { f.style.display = "block"; f.textContent = msg; }
+    }
+    window.addEventListener("error", function (e) { showBoot("error: " + (e.message || e)); });
+    window.addEventListener("unhandledrejection", function (e) { showBoot("reject: " + (e.reason && e.reason.message ? e.reason.message : e.reason)); });
+    setTimeout(function () {
+      var s = document.getElementById("status");
+      if (s && s.textContent === "starting…") showBoot("script did not start — use http://127.0.0.1:8768/app/ not a file path");
+    }, 5000);
+  </script>
   <script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
-  <script type="module" src="./main.js?v=moira3"></script>
+  <script type="module" src="./main.js?v=fix1"></script>
 </body>
 </html>

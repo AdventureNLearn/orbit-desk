@@ -22,7 +22,7 @@ import { sunCard, fieldCard, moonCard, bodyCard, walkLine } from "./lib/cards.js
 import { layoutWalk, nextShape } from "./lib/shapes.js?v=moira3";
 import { ringIndex, ringName, WALK } from "./lib/language.js?v=moira3";
 import { LOOKS, lookId, applyLook } from "./lib/look.js?v=moira3";
-import { CAMERAS, cameraId, createCraft, showRig, stepCraft, applyCraftCamera } from "./lib/craft.js?v=moira3";
+import { CAMERAS, cameraId, createCraft, showRig, stepCraft, applyCraftCamera } from "./lib/craft.js?v=fix1";
 import { pinWorldCard, tickWorldCards, worldCardCount } from "./lib/world-cards.js?v=moira3";
 import { demoBeats, DEMO_MS } from "./lib/demo.js?v=moira3";
 

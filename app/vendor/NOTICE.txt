@@ -5,3 +5,4 @@ https://github.com/mrdoob/three.js
 
 OrbitControls.js is part of Three.js examples, same license.
 Imported via the local import map: "three" → ./three.module.js
+three.module.js loads ./three.core.js (required; do not omit).
