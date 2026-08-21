@@ -145,3 +145,98 @@ export function moonMat() {
     emissiveIntensity: 0.45,
   });
 }
+
+export function makeGlassShell(radius, hex, opacity) {
+  return new THREE.Mesh(
+    new THREE.IcosahedronGeometry(radius, 2),
+    new THREE.MeshStandardMaterial({
+      color: hex,
+      emissive: hex,
+      emissiveIntensity: 0.35,
+      roughness: 0.08,
+      metalness: 0.22,
+      transparent: true,
+      opacity: opacity == null ? 0.16 : opacity,
+      side: THREE.DoubleSide,
+      depthWrite: false,
+    }),
+  );
+}
+
+export function makeGeodeWire(hex, radius, kind) {
+  const r = radius || 1.03;
+  const geo = geoForWire(kind || "icosa", r);
+  const wire = new THREE.LineSegments(
+    new THREE.WireframeGeometry(geo),
+    new THREE.LineBasicMaterial({
+      color: hex || 0xffffff,
+      transparent: true,
+      opacity: 0.72,
+    }),
+  );
+  wire.raycast = () => {};
+  wire.userData.kind = "wire";
+  return wire;
+}
+
+export function makeSaturnRing(hex, inner, outer) {
+  const geo = new THREE.RingGeometry(inner || 1.55, outer || 1.95, 64);
+  geo.rotateX(-Math.PI / 2);
+  const mesh = new THREE.Mesh(
+    geo,
+    new THREE.MeshBasicMaterial({
+      color: hex || 0xc4b5fd,
+      transparent: true,
+      opacity: 0.32,
+      side: THREE.DoubleSide,
+      depthWrite: false,
+    }),
+  );
+  mesh.raycast = () => {};
+  return mesh;
+}
+
+export function makeHexPlate(radius, hex) {
+  const geo = new THREE.CylinderGeometry(radius, radius, 0.04, 6);
+  geo.rotateY(Math.PI / 6);
+  const mesh = new THREE.Mesh(
+    geo,
+    new THREE.MeshStandardMaterial({
+      color: hex,
+      emissive: hex,
+      emissiveIntensity: 0.18,
+      transparent: true,
+      opacity: 0.14,
+      roughness: 0.3,
+      metalness: 0.15,
+      depthWrite: false,
+    }),
+  );
+  mesh.position.y = -0.12;
+  mesh.raycast = () => {};
+  return mesh;
+}
+
+export function makeCrystal(hex, size) {
+  const mesh = new THREE.Mesh(
+    new THREE.OctahedronGeometry(size || 0.12, 0),
+    new THREE.MeshStandardMaterial({
+      color: hex,
+      emissive: hex,
+      emissiveIntensity: 0.55,
+      transparent: true,
+      opacity: 0.55,
+      roughness: 0.12,
+      metalness: 0.4,
+    }),
+  );
+  mesh.raycast = () => {};
+  mesh.userData.kind = "crystal";
+  return mesh;
+}
+
+export function makeCore(hex, size) {
+  const spr = makeGlowSprite(hex, size || 2.4);
+  spr.userData.kind = "core";
+  return spr;
+}

@@ -99,6 +99,32 @@ html, body {
 #claim-slot .claim-err { color: #fb7185; margin: 4px 0; }
 #claim-slot .claim-actions { display: flex; gap: 6px; }
 #pose-banner { color: #fde68a; font-size: 11px; margin: 0 0 6px; }
+#d-open, .wc-open {
+  display: inline-block; margin: 8px 0 0; color: #7dd3fc; font-weight: 600;
+}
+#d-open[hidden], .wc-open[hidden] { display: none; }
+.world-card {
+  position: fixed; z-index: 7; width: 250px; height: 158px;
+  display: flex; flex-direction: column; overflow: hidden; border-radius: 10px;
+  --wc-zoom: 1;
+}
+.world-card .wc-bar {
+  display: flex; align-items: center; gap: 4px; min-height: 32px; padding: 4px 8px;
+  cursor: grab; border-bottom: 1px solid rgba(80,220,255,.18);
+}
+.world-card .wc-head { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: #8be9ff; font-weight: 600; font-size: 12px; }
+.world-card .wc-tools button {
+  min-height: 28px; min-width: 28px; padding: 0 7px; border-radius: 7px; cursor: pointer;
+  background: rgba(8,28,44,.4); color: #e8f4ff; border: 1px solid rgba(80,220,255,.35);
+}
+.world-card .wc-follow.is-on { border-color: #5ce1ff; color: #5ce1ff; }
+.world-card .wc-body { flex: 1; overflow: auto; padding: 8px; font-size: calc(12px * var(--wc-zoom)); }
+.world-card .wc-kind { color: #a78bfa; font-size: 10px; letter-spacing: .06em; text-transform: uppercase; }
+.world-card .wc-what { margin: 4px 0; }
+.world-card .wc-grip {
+  position: absolute; right: 0; bottom: 0; width: 22px; height: 22px; cursor: nwse-resize;
+  background: linear-gradient(135deg, transparent 52%, rgba(80,220,255,.65) 52%);
+}
 @media (max-width: 720px) {
   #picker { width: min(100vw - 16px, 280px); max-height: 28vh; }
   #desk { width: calc(100vw - 16px); height: 32vh; }

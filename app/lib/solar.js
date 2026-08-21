@@ -1,6 +1,7 @@
 export const SUN = { x: 0, y: 0, z: 0, r: 6.1 };
-export const FIELD_SPAN = 2.72;
-export const MOON_RAD = [0.88, 1.18, 1.48];
+export const PLANET_R = 1.42;
+export const FIELD_SPAN = 3.15;
+export const MOON_RAD = [1.92, 2.38, 2.86];
 export const MOON_PERIOD = 22;
 export const FIELD_PERIOD = 110;
 export const ECLIPTIC_R = 9.4;

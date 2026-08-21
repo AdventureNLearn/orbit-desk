@@ -12,13 +12,16 @@
   <canvas id="c"></canvas>
   <div id="brand">
     <div class="name">Orbit Desk</div>
-    <div class="tag">One sitting · catalog stays in the picker</div>
+    <div class="tag">Wire planets · satellites · fly your own craft</div>
   </div>
-  <nav id="dock" class="glass" aria-label="Camera">
-    <button type="button" data-view="orbit" class="is-on">Orbit</button>
+  <nav id="dock" class="glass" aria-label="Camera and look">
+    <button type="button" data-cam="orbit" class="is-on">Orbit</button>
+    <button type="button" data-cam="chase">Chase</button>
+    <button type="button" data-cam="cockpit">Cockpit</button>
+    <button type="button" id="btn-look" title="Cycle rendering look">Look</button>
     <button type="button" data-view="top">Top</button>
-    <button type="button" data-view="side">Side</button>
     <button type="button" data-view="close">Close</button>
+    <button type="button" id="btn-demo">2-min demo</button>
   </nav>
   <div id="hud">
     <span id="pick">hover a field or moon</span><br />
@@ -49,6 +52,7 @@
       <div id="d-where"></div>
       <p id="d-why"></p>
       <p id="d-train"></p>
+      <a id="d-open" hidden target="_blank" rel="noopener">Open source page</a>
       <div id="d-steps" aria-label="Walk"></div>
       <div>
         <button type="button" class="walk" id="btn-prev">Prev</button>
@@ -63,6 +67,6 @@
   <div id="peek" class="glass is-off" aria-label="Hover"></div>
   <div id="fail" class="glass"></div>
   <script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
-  <script type="module" src="./main.js"></script>
+  <script type="module" src="./main.js?v=moira3"></script>
 </body>
 </html>

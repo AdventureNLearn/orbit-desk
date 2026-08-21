@@ -17,7 +17,11 @@
       "wire": "cylinder",
       "help": "Bring sources in. Nothing here is public yet.",
       "moons": [
-        { "id": "g-sources", "name": "Sources", "help": "Where did this come from?", "first": "Name the page or file.", "stop": "Do not treat a rumor as a source.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "g-sources", "name": "Sources", "help": "Where did this come from?", "first": "Name the page or file.", "stop": "Do not treat a rumor as a source.", "tri": "Supported", "basis": "Evidence", "sats": [
+          { "id": "g-sources-cite", "name": "Cite", "help": "The page you can point to." },
+          { "id": "g-sources-date", "name": "Date", "help": "When that page was current." },
+          { "id": "g-sources-gap", "name": "Gap", "help": "What is still missing." }
+        ] },
         { "id": "g-raw", "name": "Raw notes", "help": "Uncompiled capture.", "first": "One folder for raw.", "stop": "Do not publish raw.", "tri": "Unproven", "basis": "Assumption" },
         { "id": "g-scope", "name": "Scope", "help": "What this sitting will not do.", "first": "Write the non-goal.", "stop": "Scope creep is a new sitting.", "tri": "Supported", "basis": "Inference" },
         { "id": "g-place", "name": "Place (optional)", "help": "Observer-supplied locality, session only.", "first": "Let them type it.", "stop": "Do not ship a sample city.", "tri": "Unproven", "basis": "Evidence" },

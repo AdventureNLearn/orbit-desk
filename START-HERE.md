@@ -19,6 +19,8 @@ powershell -File .\scripts\Start-Local.ps1
 
 You should see a dark sky, one sun, eight colored fields, moons inside each field, a catalog picker, and a floating desk.
 
+Default pack is **Moira public catalog**. Click a planet, then **Open source page** to land on the matching public calculator. Two-minute tour: `app/?demo=1`. Fly scaffold (no ship shipped): Orbit / Chase / Cockpit — parent your model on `window.OrbitDesk.craft.mount` ([docs/13-CRAFT.md](docs/13-CRAFT.md)).
+
 **Pass:** you can orbit, click a field, click a moon, play a walk, score a claim, and switch packs with `?pack=`.
 
 ## 3. Bind *your* catalog

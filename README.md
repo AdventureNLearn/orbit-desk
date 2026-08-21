@@ -14,6 +14,8 @@ Desk     (one card, one walk)    the work surface
 **Repo:** https://github.com/AdventureNLearn/orbit-desk  
 **Local:** open `app/index.html` (see [START-HERE.md](START-HERE.md)).
 
+Default pack is the **Moira public catalog** (`?pack=moira-public`) — eight fields mapped from https://moira-astro.com (they compute; this sitting does not). 2-minute sit: `app/?pack=moira-public&demo=1`. Add your own ship: [docs/13-CRAFT.md](docs/13-CRAFT.md).
+
 ## What this is
 
 - A **framework** (two graphs, cosmology bind, language, integrity HUD)

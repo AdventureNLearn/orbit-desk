@@ -1,0 +1,403 @@
+{
+  "id": "moira-public",
+  "name": "Moira public catalog",
+  "skyMode": "sitting",
+  "home": "https://moira-astro.com/",
+  "source": "Public catalog mapped 2026-08-21 from moira-astro.com (v6.3.0 listed). Engine and positions are theirs. This sitting does not compute DE440/DE441.",
+  "blurb": "Eight public doors from the astronomy-first site. Calculators are moons. Large catalogs (stars, asteroids) stay one moon each. Click a moon, then open the source page. Interpretation is not this layer.",
+  "sun": {
+    "title": "This sitting",
+    "help": "A workdesk over the public catalog. They compute. You sit. A person keeps the call.",
+    "url": "https://moira-astro.com/"
+  },
+  "safetyFirst": true,
+  "walk": ["notice", "name", "count", "question", "check", "stop", "carry"],
+  "fields": [
+    {
+      "id": "charts",
+      "name": "Charts",
+      "color": "#fbbf24",
+      "wire": "sphere",
+      "url": "https://moira-astro.com/features",
+      "help": "Base records: one chart, two charts, nodal frame, relationship as its own chart.",
+      "moons": [
+        {
+          "id": "natal",
+          "name": "Natal",
+          "help": "The complete sky at a recorded moment.",
+          "first": "Open the public natal calculator.",
+          "stop": "Without a known time, angles are not a known time.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/chart",
+          "sats": [
+            { "id": "natal-time", "name": "Time honesty", "help": "Known time vs placeholder." },
+            { "id": "natal-frame", "name": "House frame", "help": "Named on their calculator." },
+            { "id": "natal-free", "name": "No account", "help": "Public door, no signup required." }
+          ]
+        },
+        {
+          "id": "synastry",
+          "name": "Synastry",
+          "help": "How two charts fit.",
+          "first": "Two honest times.",
+          "stop": "Do not invent the other record.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/synastry"
+        },
+        {
+          "id": "draconic",
+          "name": "Draconic",
+          "help": "Nodal-zodiac recast of a chart.",
+          "first": "Open the public draconic calculator.",
+          "stop": "A recast is not a second birth.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/draconic"
+        },
+        {
+          "id": "composite",
+          "name": "Composite & Davison",
+          "help": "The relationship as its own chart, not only a comparison.",
+          "first": "Open the public composite calculator.",
+          "stop": "Null motion stays null if they publish it that way.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/composite"
+        }
+      ]
+    },
+    {
+      "id": "timing",
+      "name": "Timing",
+      "color": "#38bdf8",
+      "wire": "cone",
+      "url": "https://moira-astro.com/features",
+      "help": "What the clock is doing to a base record.",
+      "moons": [
+        {
+          "id": "transits",
+          "name": "Transits",
+          "help": "Today's sky against the base.",
+          "first": "Open the public transits calculator.",
+          "stop": "A live sample is not a kernel.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/transits"
+        },
+        {
+          "id": "solar-return",
+          "name": "Solar return",
+          "help": "Year-ahead slice, birthday to birthday.",
+          "first": "Open the public solar-return calculator.",
+          "stop": "Not a personality rewrite.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/solar-return"
+        },
+        {
+          "id": "lunar-return",
+          "name": "Lunar return",
+          "help": "Month-ahead slice.",
+          "first": "Open the public lunar-return calculator.",
+          "stop": "Placeholder time kills this moon.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/lunar-return"
+        },
+        {
+          "id": "hours",
+          "name": "Planetary hours",
+          "help": "The planetary rhythm of a day.",
+          "first": "Open the public hours calculator.",
+          "stop": "Local clock is theirs to enter.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/planetary-hours"
+        }
+      ]
+    },
+    {
+      "id": "hellenistic",
+      "name": "Hellenistic",
+      "color": "#a78bfa",
+      "wire": "icosa",
+      "url": "https://moira-astro.com/hellenistic-astrology",
+      "help": "Sect, condition, lots, and current timing receipts on one public door.",
+      "moons": [
+        {
+          "id": "hellenistic-essentials",
+          "name": "Hellenistic essentials",
+          "help": "Sect, typed planetary condition, foundational lots, current timing receipts.",
+          "first": "Open the public Hellenistic page.",
+          "stop": "Exact local time is required on their door; they will not calculate from a silent placeholder.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/hellenistic-astrology",
+          "sats": [
+            { "id": "h-sect", "name": "Sect", "help": "Day/night condition." },
+            { "id": "h-lots", "name": "Lots", "help": "Foundational lots." },
+            { "id": "h-timing", "name": "Timing receipts", "help": "Current timing, cited." }
+          ]
+        },
+        {
+          "id": "timelords",
+          "name": "Time lords",
+          "help": "Firdaria, Zodiacal Releasing, and related contracts live in their docs.",
+          "first": "Open Timing & Timelords in their documentation.",
+          "stop": "Do not mix two canons silently.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/docs"
+        }
+      ]
+    },
+    {
+      "id": "vedic",
+      "name": "Vedic",
+      "color": "#2dd4bf",
+      "wire": "octa",
+      "url": "https://moira-astro.com/features",
+      "help": "A parallel public surface: five-bird timing, dasha chapters, strength.",
+      "moons": [
+        {
+          "id": "pancha-pakshi",
+          "name": "Pancha Pakshi",
+          "help": "Source-declared five-bird timing for the present moment.",
+          "first": "Open the public Pancha Pakshi calculator.",
+          "stop": "Requires an exact local time on their door.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/pancha-pakshi"
+        },
+        {
+          "id": "dasha",
+          "name": "Vimshottari Dasha",
+          "help": "Life chapters and their timing.",
+          "first": "Open the public dasha calculator.",
+          "stop": "A chapter is not an ephemeris.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/dasha"
+        },
+        {
+          "id": "shadbala",
+          "name": "Shadbala",
+          "help": "How strong each planet is in the chart, on their door.",
+          "first": "Open the public Shadbala calculator.",
+          "stop": "Strength scores are their computation, not this sitting.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/shadbala"
+        }
+      ]
+    },
+    {
+      "id": "forecast",
+      "name": "Forecast",
+      "color": "#c084fc",
+      "wire": "dodeca",
+      "url": "https://moira-astro.com/features",
+      "help": "Enhanced public layers: progressions, personal daily sky, maps, printable chart art.",
+      "moons": [
+        {
+          "id": "progressions",
+          "name": "Progressions",
+          "help": "How the chart has grown. Symbolic time, labeled on their site.",
+          "first": "Open the public progressions calculator.",
+          "stop": "Do not call this astronomy.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/progressions"
+        },
+        {
+          "id": "my-sky",
+          "name": "My Sky",
+          "help": "Personal daily sky, read on their door.",
+          "first": "Open My Sky.",
+          "stop": "A reading is interpretation. Keep the split.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/my-sky"
+        },
+        {
+          "id": "astrocartography",
+          "name": "Astrocartography",
+          "help": "Where on Earth a chart is mapped. They draw the map.",
+          "first": "Open the public astrocartography calculator.",
+          "stop": "Do not paste a sample locality into this pack.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/astrocartography"
+        },
+        {
+          "id": "ephemera",
+          "name": "Ephemera",
+          "help": "Chart poster designer: printable art.",
+          "first": "Open the public poster designer.",
+          "stop": "Art is not a residual.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/poster"
+        }
+      ]
+    },
+    {
+      "id": "engine",
+      "name": "Engine",
+      "color": "#94a3b8",
+      "wire": "box",
+      "url": "https://moira-astro.com/docs",
+      "help": "Inspectable computation. Large catalogs stay one moon. Do not pour 10,025 bodies into the sky.",
+      "moons": [
+        {
+          "id": "docs",
+          "name": "Docs",
+          "help": "Layered import surface: essentials, classical, predictive, Vedic, facade.",
+          "first": "Open https://moira-astro.com/docs",
+          "stop": "This sitting does not reimplement the pipeline.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/docs",
+          "sats": [
+            { "id": "eng-essentials", "name": "Essentials", "help": "Tier 1 natal surface." },
+            { "id": "eng-classical", "name": "Classical", "help": "Dignities, lots, stars, time lords." },
+            { "id": "eng-predictive", "name": "Predictive", "help": "Transits, progressions, synastry, eclipses." },
+            { "id": "eng-vedic", "name": "Vedic surface", "help": "Parallel specialist import." },
+            { "id": "eng-facade", "name": "Facade", "help": "Complete admitted surface." }
+          ]
+        },
+        {
+          "id": "inspect",
+          "name": "Inspect",
+          "help": "Every calculation inspectable. Light Box doctrine on their about page.",
+          "first": "Open About / Light Box.",
+          "stop": "A wire planet here is not a residual.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/about"
+        },
+        {
+          "id": "stars",
+          "name": "Star registry",
+          "help": "1,809-star Gaia DR3-linked registry. One moon, not 1,809 orbs.",
+          "first": "Read the features record.",
+          "stop": "Do not instance one wire per star.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/features"
+        },
+        {
+          "id": "asteroids",
+          "name": "Small bodies",
+          "help": "10,025 position-capable asteroids in their installed manifest. Catalog membership is not an ephemeris.",
+          "first": "Keep this as a table on their side.",
+          "stop": "Do not dump the fleet into Graph B.",
+          "tri": "Supported",
+          "basis": "Inference",
+          "url": "https://moira-astro.com/features"
+        },
+        {
+          "id": "source-code",
+          "name": "Source",
+          "help": "MIT Python engine on GitHub.",
+          "first": "Open the public repository.",
+          "stop": "This desk does not wrap their library.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://github.com/TheDaniel166/moira"
+        }
+      ]
+    },
+    {
+      "id": "workspace",
+      "name": "Workspace",
+      "color": "#7dd3fc",
+      "wire": "cylinder",
+      "url": "https://moira-astro.com/workspace",
+      "help": "Professional research environment. Public FAQ: up to eight named workstreams. Saved charts stay on their side.",
+      "moons": [
+        {
+          "id": "ws-door",
+          "name": "Workspace door",
+          "help": "Browser research environment. Natal, transit, synastry, progression, return workflows.",
+          "first": "Open /workspace.",
+          "stop": "Subscription terms are theirs. This sitting does not bill.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/workspace"
+        },
+        {
+          "id": "ws-streams",
+          "name": "Eight workstreams",
+          "help": "A small integer of live threads. Same cap as eight fields.",
+          "first": "Create or switch a workstream on their door.",
+          "stop": "Do not clone their billing into this kit.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/workspace"
+        },
+        {
+          "id": "ws-wheel",
+          "name": "Chart wheel",
+          "help": "They own the wheel. This sitting is not SVG generation.",
+          "first": "Use their interactive wheel.",
+          "stop": "Public features table: SVG chart generation is not claimed here.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/workspace"
+        }
+      ]
+    },
+    {
+      "id": "gate",
+      "name": "Gate",
+      "color": "#f87171",
+      "wire": "tetra",
+      "url": "https://moira-astro.com/trust",
+      "help": "Astronomy vs interpretation. A person signs. This desk does not certify.",
+      "moons": [
+        {
+          "id": "split",
+          "name": "Layer split",
+          "help": "Positions are astronomy. Meanings assigned to signs and houses are interpretation. Their FAQ says so.",
+          "first": "Keep both labels visible.",
+          "stop": "Do not collapse them on this sky.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/"
+        },
+        {
+          "id": "trust",
+          "name": "Trust center",
+          "help": "Operating ledger for data, AI, subscriptions, community.",
+          "first": "Open the public trust center.",
+          "stop": "Do not copy private account data into a pack.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/trust"
+        },
+        {
+          "id": "disclaimer",
+          "name": "Disclaimer",
+          "help": "Not legal, medical, or certified-practice advice.",
+          "first": "Open their disclaimer.",
+          "stop": "This sitting does not certify, sue, or command.",
+          "tri": "Supported",
+          "basis": "Evidence",
+          "url": "https://moira-astro.com/disclaimer"
+        },
+        {
+          "id": "sign",
+          "name": "Sign",
+          "help": "Human final call on this claim card.",
+          "first": "Score Supported / Unproven / Disputed.",
+          "stop": "Software does not auto-support. Unsigned is not Held.",
+          "tri": "Supported",
+          "basis": "Evidence"
+        }
+      ]
+    }
+  ]
+}

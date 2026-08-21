@@ -32,6 +32,20 @@ export function layoutWalk(shapeId, steps) {
     out.notice = { x: 0, y: 0.62, z: -1.2 };
     out.name = { x: -1.25, y: 0.32, z: 0.78 };
     out.count = { x: 1.25, y: 0.32, z: 0.78 };
+  } else if (shapeId === "double-helix") {
+    steps.forEach((id, i) => {
+      const t = i * 0.82;
+      const lane = i % 2 === 0 ? 1 : -1;
+      out[id] = { x: Math.cos(t) * 0.92 * lane, y: 0.08 + i * 0.26, z: Math.sin(t) * 0.92 };
+    });
+  } else if (shapeId === "north-star") {
+    const hub = steps[Math.min(3, steps.length - 1)] || steps[0];
+    out[hub] = { x: 0, y: 0.55, z: 0 };
+    steps.forEach((id, i) => {
+      if (id === hub) return;
+      const a = (i / Math.max(steps.length, 1)) * Math.PI * 2 - Math.PI / 2;
+      out[id] = { x: Math.cos(a) * 1.58, y: 0.26, z: Math.sin(a) * 1.58 };
+    });
   } else {
     steps.forEach((id, i) => {
       const h = honeycombAt(i, 0.88);
@@ -48,7 +62,7 @@ export function layoutWalk(shapeId, steps) {
 }
 
 export function nextShape(current) {
-  const all = ["honeycomb", "spine", "integrity-triangle"];
+  const all = ["honeycomb", "spine", "double-helix", "north-star", "integrity-triangle"];
   const i = all.indexOf(current);
   return all[(i + 1) % all.length];
 }

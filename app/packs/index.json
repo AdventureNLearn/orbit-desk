@@ -1,6 +1,7 @@
 {
-  "default": "studio",
+  "default": "moira-public",
   "packs": [
+    { "id": "moira-public", "file": "moira-public.json", "name": "Moira public catalog" },
     { "id": "studio", "file": "studio.json", "name": "Studio Atlas" },
     { "id": "research", "file": "research.json", "name": "Research workstreams" },
     { "id": "astronomy-pose", "file": "astronomy-pose.json", "name": "Astronomy pose (example)" }

@@ -7,3 +7,7 @@ See app/vendor/three.module.js header and app/vendor/NOTICE.txt.
 Orbit Desk is a sitting / workdesk visualization framework.
 It is not an ephemeris, natal-chart engine, or licensed-practice tool.
 Astronomy numbers in example packs are labeled examples, not JPL output.
+
+The `moira-public` pack maps public doors from https://moira-astro.com
+and https://github.com/TheDaniel166/moira (MIT). Positions, kernels, and
+residuals stay in that project. This sitting only sits with the catalog.

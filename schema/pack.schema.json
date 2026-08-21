@@ -10,13 +10,15 @@
     "name": { "type": "string", "minLength": 1, "maxLength": 80 },
     "skyMode": { "enum": ["sitting", "ecliptic"] },
     "blurb": { "type": "string", "maxLength": 400 },
-    "source": { "type": "string", "maxLength": 120 },
+    "source": { "type": "string", "maxLength": 240 },
+    "home": { "type": "string", "format": "uri" },
     "sun": {
       "type": "object",
       "required": ["title", "help"],
       "properties": {
         "title": { "type": "string" },
-        "help": { "type": "string" }
+        "help": { "type": "string" },
+        "url": { "type": "string", "format": "uri" }
       },
       "additionalProperties": false
     },
@@ -65,7 +67,22 @@
         "stop": { "type": "string" },
         "tri": { "$ref": "#/$defs/tri" },
         "basis": { "$ref": "#/$defs/basis" },
-        "kind": { "enum": ["named", "sealed"] }
+        "kind": { "enum": ["named", "sealed"] },
+        "url": { "type": "string", "format": "uri" },
+        "sats": {
+          "type": "array",
+          "maxItems": 8,
+          "items": {
+            "type": "object",
+            "required": ["id", "name"],
+            "properties": {
+              "id": { "type": "string" },
+              "name": { "type": "string" },
+              "help": { "type": "string" },
+              "url": { "type": "string", "format": "uri" }
+            }
+          }
+        }
       }
     },
     "field": {
@@ -77,6 +94,7 @@
         "name": { "type": "string" },
         "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
         "help": { "type": "string" },
+        "url": { "type": "string", "format": "uri" },
         "wire": { "$ref": "#/$defs/wire" },
         "moons": {
           "type": "array",
