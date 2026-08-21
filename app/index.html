@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <title>Orbit Desk</title>
+  <meta name="robots" content="noindex" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="galaxy" aria-hidden="true"></div>
+  <canvas id="c"></canvas>
+  <div id="brand">
+    <div class="name">Orbit Desk</div>
+    <div class="tag">One sitting · catalog stays in the picker</div>
+  </div>
+  <nav id="dock" class="glass" aria-label="Camera">
+    <button type="button" data-view="orbit" class="is-on">Orbit</button>
+    <button type="button" data-view="top">Top</button>
+    <button type="button" data-view="side">Side</button>
+    <button type="button" data-view="close">Close</button>
+  </nav>
+  <div id="hud">
+    <span id="pick">hover a field or moon</span><br />
+    <span id="status">starting…</span>
+  </div>
+  <aside id="picker" class="glass" aria-label="Catalog">
+    <div id="pick-body">
+      <div id="perf"><span id="p-fps">—</span> fps</div>
+      <label class="k" for="sel-pack">Pack</label>
+      <select id="sel-pack" aria-label="Pack"></select>
+      <label class="k" for="sel-field">Field</label>
+      <select id="sel-field" aria-label="Field"></select>
+      <div id="moon-list"></div>
+    </div>
+  </aside>
+  <section id="desk" class="glass" aria-label="Desk">
+    <div id="desk-bar">
+      <div id="d-head">Sitting</div>
+      <div id="desk-tools">
+        <button type="button" id="desk-zoom-out" title="Smaller">−</button>
+        <button type="button" id="desk-zoom-in" title="Larger">+</button>
+        <button type="button" id="desk-lock">Lock</button>
+      </div>
+    </div>
+    <div id="desk-body">
+      <p id="pose-banner" hidden>Astronomy pose. Interpretation is not this layer.</p>
+      <div><span class="k" id="d-kind">Sun</span></div>
+      <div id="d-where"></div>
+      <p id="d-why"></p>
+      <p id="d-train"></p>
+      <div id="d-steps" aria-label="Walk"></div>
+      <div>
+        <button type="button" class="walk" id="btn-prev">Prev</button>
+        <button type="button" class="walk" id="btn-play">Play</button>
+        <button type="button" class="walk" id="btn-next">Next</button>
+        <button type="button" class="walk" id="btn-shape">Shape</button>
+      </div>
+      <div id="claim-slot"></div>
+    </div>
+    <div id="desk-grip" aria-hidden="true"></div>
+  </section>
+  <div id="peek" class="glass is-off" aria-label="Hover"></div>
+  <div id="fail" class="glass"></div>
+  <script type="importmap">{ "imports": { "three": "./vendor/three.module.js" } }</script>
+  <script type="module" src="./main.js"></script>
+</body>
+</html>

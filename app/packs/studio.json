@@ -1,0 +1,118 @@
+{
+  "id": "studio",
+  "name": "Studio Atlas",
+  "skyMode": "sitting",
+  "blurb": "A generic skill-system sitting. Eight desks. Moons are jobs inside those desks. The catalog stays in the picker.",
+  "sun": {
+    "title": "This sitting",
+    "help": "One focus. Industry, job, and sample live here as words — not as extra planets."
+  },
+  "safetyFirst": true,
+  "walk": ["notice", "name", "count", "question", "check", "stop", "carry"],
+  "fields": [
+    {
+      "id": "gather",
+      "name": "Gather",
+      "color": "#38bdf8",
+      "wire": "cylinder",
+      "help": "Bring sources in. Nothing here is public yet.",
+      "moons": [
+        { "id": "g-sources", "name": "Sources", "help": "Where did this come from?", "first": "Name the page or file.", "stop": "Do not treat a rumor as a source.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "g-raw", "name": "Raw notes", "help": "Uncompiled capture.", "first": "One folder for raw.", "stop": "Do not publish raw.", "tri": "Unproven", "basis": "Assumption" },
+        { "id": "g-scope", "name": "Scope", "help": "What this sitting will not do.", "first": "Write the non-goal.", "stop": "Scope creep is a new sitting.", "tri": "Supported", "basis": "Inference" },
+        { "id": "g-place", "name": "Place (optional)", "help": "Observer-supplied locality, session only.", "first": "Let them type it.", "stop": "Do not ship a sample city.", "tri": "Unproven", "basis": "Evidence" },
+        { "id": "g-sealed", "name": "Sealed intake", "help": "Capacity for later sources.", "first": "Leave unnamed.", "stop": "Do not fake coverage.", "tri": "Disputed", "basis": "Assumption", "kind": "sealed" }
+      ]
+    },
+    {
+      "id": "compile",
+      "name": "Compile",
+      "color": "#2dd4bf",
+      "wire": "box",
+      "help": "Write what is known. Cite. Folders become fields.",
+      "moons": [
+        { "id": "c-index", "name": "Index", "help": "The catalog, still 2D.", "first": "List live folders.", "stop": "Do not draw the index as moons.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "c-ids", "name": "Stable ids", "help": "Names can change. Ids should not.", "first": "Kebab-case ids.", "stop": "Do not reuse an id for a new seat.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "c-blurb", "name": "Help lines", "help": "One sentence a stranger gets.", "first": "Write help / first / stop.", "stop": "Empty stubs are not moons.", "tri": "Unproven", "basis": "Inference" },
+        { "id": "c-archive", "name": "Archive bind", "help": "Deep files stay sealed.", "first": "One archive field later.", "stop": "No bulk ingest.", "tri": "Supported", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "judge",
+      "name": "Judge",
+      "color": "#a78bfa",
+      "wire": "diamond",
+      "help": "Score the claim. Evidence, inference, or assumption.",
+      "moons": [
+        { "id": "j-claim", "name": "The claim", "help": "One sentence under test.", "first": "Type it on the card.", "stop": "A vibe is not a claim.", "tri": "Unproven", "basis": "Assumption" },
+        { "id": "j-tri", "name": "Tri-state", "help": "Supported, Unproven, or Disputed.", "first": "Pick one.", "stop": "Software does not auto-support.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "j-basis", "name": "Basis", "help": "What kind of reason.", "first": "Mark Evidence / Inference / Assumption.", "stop": "Do not hide a guess as evidence.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "j-counter", "name": "Counter", "help": "What would disprove it.", "first": "Name the missing record.", "stop": "Do not steelman with invented facts.", "tri": "Unproven", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "make",
+      "name": "Make",
+      "color": "#f59e0b",
+      "wire": "octa",
+      "help": "Do one thing. Surgical. One tree.",
+      "moons": [
+        { "id": "m-one", "name": "One thing", "help": "A single named action.", "first": "Write the next move.", "stop": "Two trees is a new sitting.", "tri": "Supported", "basis": "Inference" },
+        { "id": "m-frame", "name": "Frame", "help": "Listed check before you build.", "first": "Sketch the sitting bind.", "stop": "Do not skip Stop on safety work.", "tri": "Unproven", "basis": "Inference" },
+        { "id": "m-mesh", "name": "Shared mesh", "help": "Instance, do not unique-GLB.", "first": "One moon geometry.", "stop": "No Earth maps on sprites.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "m-words", "name": "Human words", "help": "Glass language only.", "first": "Sun, field, moon, walk.", "stop": "No builder jargon on the dock.", "tri": "Supported", "basis": "Evidence" }
+      ]
+    },
+    {
+      "id": "test",
+      "name": "Test",
+      "color": "#f472b6",
+      "wire": "icosa",
+      "help": "What would count. A listed step.",
+      "moons": [
+        { "id": "t-smoke", "name": "Smoke", "help": "Packs parse. Caps hold.", "first": "Run scripts/smoke.mjs", "stop": "Tokens are not a test.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "t-fps", "name": "FPS gate", "help": "Abort under 20 fps.", "first": "Watch the dock meter.", "stop": "Do not raise N on a red GPU.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "t-click", "name": "Click path", "help": "Field, moon, walk, claim.", "first": "Exercise it like a person.", "stop": "A screenshot is not verification.", "tri": "Unproven", "basis": "Inference" },
+        { "id": "t-2d", "name": "Fail closed", "help": "Picker and desk without WebGL.", "first": "Hide the canvas in your head.", "stop": "Do not make GPU the only door.", "tri": "Unproven", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "teach",
+      "name": "Teach",
+      "color": "#c9a227",
+      "wire": "sphere",
+      "help": "Caption the same walk for student, professional, or citizen.",
+      "moons": [
+        { "id": "e-student", "name": "Student", "help": "Follow the listed steps.", "first": "Notice before you name.", "stop": "This is not a license.", "tri": "Supported", "basis": "Inference" },
+        { "id": "e-pro", "name": "Professional", "help": "Listed check plus role.", "first": "Who signs.", "stop": "Classroom is not a jobsite.", "tri": "Unproven", "basis": "Assumption" },
+        { "id": "e-citizen", "name": "Citizen", "help": "Hold + human call.", "first": "They keep the call.", "stop": "Do not command.", "tri": "Supported", "basis": "Inference" },
+        { "id": "e-sample", "name": "Sample", "help": "How this assignment is shown.", "first": "Pick explain / practice / stop-first.", "stop": "A sample is not the catalog.", "tri": "Unproven", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "rest",
+      "name": "Rest",
+      "color": "#94a3b8",
+      "wire": "torus",
+      "help": "Carry labels forward. Do not thrash the sitting.",
+      "moons": [
+        { "id": "r-carry", "name": "Carry forward", "help": "Keep tri-state after you leave.", "first": "Write what you still do not know.", "stop": "Do not reset honesty for polish.", "tri": "Supported", "basis": "Inference" },
+        { "id": "r-bookmark", "name": "Bookmark", "help": "Save this sitting locally.", "first": "Title + field + moon.", "stop": "Bookmarks are not the catalog.", "tri": "Unproven", "basis": "Assumption" },
+        { "id": "r-pin", "name": "Pin", "help": "If a look fails, restore.", "first": "Keep a last-good snapshot.", "stop": "Do not polish a stamp in place until you mean to replace it.", "tri": "Unproven", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "gate",
+      "name": "Gate",
+      "color": "#f87171",
+      "wire": "tetra",
+      "help": "A person signs. Stop is real.",
+      "moons": [
+        { "id": "k-sign", "name": "Sign", "help": "Human final call.", "first": "The claim card.", "stop": "Unsigned is not Held.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "k-opsec", "name": "Clean share", "help": "No secrets, no sample cities, no PII.", "first": "Search the pack.", "stop": "If incomplete, say incomplete.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "k-stop", "name": "Stop", "help": "Fail closed when acting is unsafe.", "first": "Keep Stop on the walk.", "stop": "Do not skip Stop to look finished.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "k-ship", "name": "Ship meaning", "help": "A live route, a tag, or a written decision.", "first": "Name which.", "stop": "Tokens are not ship.", "tri": "Supported", "basis": "Inference" }
+      ]
+    }
+  ]
+}

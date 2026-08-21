@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://orbit-desk.local/schema/pack.schema.json",
+  "title": "Orbit Desk pack",
+  "type": "object",
+  "required": ["id", "name", "skyMode", "sun", "fields", "walk"],
+  "additionalProperties": false,
+  "properties": {
+    "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+    "name": { "type": "string", "minLength": 1, "maxLength": 80 },
+    "skyMode": { "enum": ["sitting", "ecliptic"] },
+    "blurb": { "type": "string", "maxLength": 400 },
+    "source": { "type": "string", "maxLength": 120 },
+    "sun": {
+      "type": "object",
+      "required": ["title", "help"],
+      "properties": {
+        "title": { "type": "string" },
+        "help": { "type": "string" }
+      },
+      "additionalProperties": false
+    },
+    "walk": {
+      "type": "array",
+      "minItems": 3,
+      "maxItems": 8,
+      "items": {
+        "enum": ["notice", "name", "count", "question", "check", "stop", "carry"]
+      }
+    },
+    "safetyFirst": { "type": "boolean" },
+    "bodies": {
+      "type": "array",
+      "maxItems": 24,
+      "items": { "$ref": "#/$defs/body" }
+    },
+    "fields": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 8,
+      "items": { "$ref": "#/$defs/field" }
+    }
+  },
+  "allOf": [
+    {
+      "if": { "properties": { "skyMode": { "const": "ecliptic" } } },
+      "then": { "required": ["bodies"] }
+    }
+  ],
+  "$defs": {
+    "tri": { "enum": ["Supported", "Unproven", "Disputed"] },
+    "basis": { "enum": ["Evidence", "Inference", "Assumption"] },
+    "wire": {
+      "enum": ["sphere", "icosa", "octa", "diamond", "tetra", "dodeca", "box", "cylinder", "cone", "torus", "ring"]
+    },
+    "moon": {
+      "type": "object",
+      "required": ["id", "name", "help", "first", "stop", "tri", "basis"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "help": { "type": "string" },
+        "first": { "type": "string" },
+        "stop": { "type": "string" },
+        "tri": { "$ref": "#/$defs/tri" },
+        "basis": { "$ref": "#/$defs/basis" },
+        "kind": { "enum": ["named", "sealed"] }
+      }
+    },
+    "field": {
+      "type": "object",
+      "required": ["id", "name", "color", "help", "moons"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "color": { "type": "string", "pattern": "^#[0-9A-Fa-f]{6}$" },
+        "help": { "type": "string" },
+        "wire": { "$ref": "#/$defs/wire" },
+        "moons": {
+          "type": "array",
+          "maxItems": 30,
+          "items": { "$ref": "#/$defs/moon" }
+        }
+      }
+    },
+    "body": {
+      "type": "object",
+      "required": ["id", "name", "longitude"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string" },
+        "name": { "type": "string" },
+        "kind": { "type": "string" },
+        "longitude": { "type": "number", "minimum": 0, "maximum": 360 },
+        "latitude": { "type": "number", "minimum": -90, "maximum": 90 },
+        "source": { "type": "string" },
+        "help": { "type": "string" }
+      }
+    }
+  }
+}

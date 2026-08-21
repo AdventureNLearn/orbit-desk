@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Orbit Desk sitting",
+  "type": "object",
+  "required": ["packId", "fieldId", "moonId", "walkIndex"],
+  "additionalProperties": false,
+  "properties": {
+    "packId": { "type": "string" },
+    "fieldId": { "type": "string" },
+    "moonId": { "type": "string" },
+    "walkIndex": { "type": "integer", "minimum": 0 }
+  }
+}

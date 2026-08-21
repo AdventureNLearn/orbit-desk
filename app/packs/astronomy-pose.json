@@ -1,0 +1,111 @@
+{
+  "id": "astronomy-pose",
+  "name": "Astronomy pose (example)",
+  "skyMode": "ecliptic",
+  "source": "example-not-ephemeris",
+  "blurb": "Caller-supplied longitudes placed on a ring. These numbers are round examples. They are not JPL output. Interpretation is not this layer.",
+  "sun": {
+    "title": "Observer sitting",
+    "help": "Center well is the sitting, not a claimed solar mass. Astronomy pose. Interpretation is not this layer."
+  },
+  "safetyFirst": true,
+  "walk": ["notice", "name", "count", "question", "stop", "carry"],
+  "bodies": [
+    { "id": "sun", "name": "Sun", "kind": "luminary", "longitude": 120, "latitude": 0, "source": "example-not-ephemeris", "help": "Example longitude only." },
+    { "id": "moon", "name": "Moon", "kind": "luminary", "longitude": 210, "latitude": 0, "source": "example-not-ephemeris", "help": "Example longitude only." },
+    { "id": "mercury", "name": "Mercury", "kind": "planet", "longitude": 108, "latitude": 0, "source": "example-not-ephemeris", "help": "Example longitude only." },
+    { "id": "venus", "name": "Venus", "kind": "planet", "longitude": 95, "latitude": 0, "source": "example-not-ephemeris", "help": "Example longitude only." },
+    { "id": "mars", "name": "Mars", "kind": "planet", "longitude": 330, "latitude": 0, "source": "example-not-ephemeris", "help": "Example longitude only." },
+    { "id": "jupiter", "name": "Jupiter", "kind": "planet", "longitude": 45, "latitude": 0, "source": "example-not-ephemeris", "help": "Example longitude only." },
+    { "id": "saturn", "name": "Saturn", "kind": "planet", "longitude": 300, "latitude": 0, "source": "example-not-ephemeris", "help": "Example longitude only." },
+    { "id": "uranus", "name": "Uranus", "kind": "planet", "longitude": 15, "latitude": 0, "source": "example-not-ephemeris", "help": "Example longitude only." },
+    { "id": "neptune", "name": "Neptune", "kind": "planet", "longitude": 330, "latitude": 0, "source": "example-not-ephemeris", "help": "Example longitude only." },
+    { "id": "pluto", "name": "Pluto", "kind": "planet", "longitude": 270, "latitude": 0, "source": "example-not-ephemeris", "help": "Example longitude only." }
+  ],
+  "fields": [
+    {
+      "id": "pose",
+      "name": "Pose",
+      "color": "#7dd3fc",
+      "wire": "ring",
+      "help": "Where caller-supplied bodies sit on the ring.",
+      "moons": [
+        { "id": "p-source", "name": "Source line", "help": "Who computed the numbers.", "first": "Read pack.source.", "stop": "Orbit Desk did not compute these.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "p-long", "name": "Longitude", "help": "Degrees 0–360.", "first": "Hover a body.", "stop": "Round examples are not residuals.", "tri": "Supported", "basis": "Evidence" }
+      ]
+    },
+    {
+      "id": "split",
+      "name": "Split",
+      "color": "#fbbf24",
+      "wire": "diamond",
+      "help": "Astronomy vs interpretation.",
+      "moons": [
+        { "id": "s-astro", "name": "Astronomy", "help": "Positions.", "first": "The ring.", "stop": "Do not assign meaning here.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "s-interp", "name": "Interpretation", "help": "A later layer.", "first": "Keep it off this pack.", "stop": "Do not collapse the split.", "tri": "Unproven", "basis": "Assumption" }
+      ]
+    },
+    {
+      "id": "bind",
+      "name": "Bind",
+      "color": "#2dd4bf",
+      "wire": "icosa",
+      "help": "How to replace examples with engine output.",
+      "moons": [
+        { "id": "b-json", "name": "JSON in", "help": "name + longitude.", "first": "See docs/09-ADAPTERS.md", "stop": "Do not paste kernels into git.", "tri": "Supported", "basis": "Inference" },
+        { "id": "b-version", "name": "Version", "help": "Engine version on source.", "first": "Write it.", "stop": "A historical receipt is not this run.", "tri": "Unproven", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "catalog",
+      "name": "Catalog",
+      "color": "#94a3b8",
+      "wire": "box",
+      "help": "Extra bodies stay in a table.",
+      "moons": [
+        { "id": "c-cap", "name": "Cap", "help": "Starter draws ≤24 pose bodies.", "first": "Pack.bodies max 24.", "stop": "More belong in Graph A.", "tri": "Supported", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "desk",
+      "name": "Desk",
+      "color": "#c084fc",
+      "wire": "octa",
+      "help": "Click a body, read the card.",
+      "moons": [
+        { "id": "d-card", "name": "Card", "help": "Name, longitude, source.", "first": "Click the ring.", "stop": "The card is not a wheel.", "tri": "Supported", "basis": "Evidence" }
+      ]
+    },
+    {
+      "id": "walk",
+      "name": "Walk",
+      "color": "#c9a227",
+      "wire": "sphere",
+      "help": "Notice the pose. Name the claim. Stop before meaning.",
+      "moons": [
+        { "id": "w-notice", "name": "Notice", "help": "Look at the ring first.", "first": "Orbit.", "stop": "Do not interpret yet.", "tri": "Supported", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "Notes",
+      "color": "#38bdf8",
+      "wire": "cylinder",
+      "help": "Device-local.",
+      "moons": [
+        { "id": "o-local", "name": "Local", "help": "Your notes stay here.", "first": "Claim card.", "stop": "No secrets.", "tri": "Unproven", "basis": "Assumption" }
+      ]
+    },
+    {
+      "id": "gate",
+      "name": "Gate",
+      "color": "#f87171",
+      "wire": "tetra",
+      "help": "A person signs. This page is not a chart product.",
+      "moons": [
+        { "id": "k-not-chart", "name": "Not a chart product", "help": "No houses, no aspects, no dignity in this pack.", "first": "Read the blurb.", "stop": "Do not market this as a wheel.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "k-sign", "name": "Sign", "help": "Human final call.", "first": "Claim card.", "stop": "Unsigned is not Held.", "tri": "Supported", "basis": "Evidence" }
+      ]
+    }
+  ]
+}

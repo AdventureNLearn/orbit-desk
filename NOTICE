@@ -1,0 +1,9 @@
+Orbit Desk
+MIT License — see LICENSE.
+
+This kit includes Three.js (Copyright 2010-2025 Three.js Authors, MIT).
+See app/vendor/three.module.js header and app/vendor/NOTICE.txt.
+
+Orbit Desk is a sitting / workdesk visualization framework.
+It is not an ephemeris, natal-chart engine, or licensed-practice tool.
+Astronomy numbers in example packs are labeled examples, not JPL output.

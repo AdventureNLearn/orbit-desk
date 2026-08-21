@@ -1,0 +1,107 @@
+{
+  "id": "research",
+  "name": "Research workstreams",
+  "skyMode": "sitting",
+  "blurb": "Eight named workstreams as fields. Techniques are moons. A large method catalog stays in the picker — never as extra planets.",
+  "sun": {
+    "title": "This workstream set",
+    "help": "Up to eight live research threads. Saved records can be shared; the sitting is what you are looking at now."
+  },
+  "safetyFirst": true,
+  "walk": ["notice", "name", "count", "question", "check", "stop", "carry"],
+  "fields": [
+    {
+      "id": "natal",
+      "name": "Natal",
+      "color": "#fbbf24",
+      "wire": "sphere",
+      "help": "The base chart or base record for this person or question.",
+      "moons": [
+        { "id": "n-time", "name": "Time honesty", "help": "Known time vs placeholder.", "first": "Say which.", "stop": "Do not compute angles from a silent noon.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "n-frame", "name": "Frame", "help": "Which house or coordinate frame.", "first": "Name the system.", "stop": "A default is a policy, not a secret.", "tri": "Unproven", "basis": "Inference" },
+        { "id": "n-receipt", "name": "Receipt", "help": "Engine version + corpus.", "first": "Write the version string.", "stop": "Do not treat a historical residual as current truth.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "n-body", "name": "Body list", "help": "What is in this sitting.", "first": "Luminaries first.", "stop": "Do not pour a 10k catalog here.", "tri": "Supported", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "timing",
+      "name": "Timing",
+      "color": "#38bdf8",
+      "wire": "cone",
+      "help": "Transits, hours, chapters. What the clock is doing to the base.",
+      "moons": [
+        { "id": "t-now", "name": "Now", "help": "Current sky vs the base.", "first": "Timestamp in UTC.", "stop": "Live sample is not a kernel.", "tri": "Unproven", "basis": "Evidence" },
+        { "id": "t-chapter", "name": "Chapter", "help": "A named period.", "first": "Cite the method.", "stop": "Do not mix two timing canons silently.", "tri": "Unproven", "basis": "Inference" },
+        { "id": "t-hour", "name": "Hour", "help": "Rhythm of a day.", "first": "Local clock, labeled.", "stop": "Placeholder time kills this moon.", "tri": "Unproven", "basis": "Assumption" }
+      ]
+    },
+    {
+      "id": "returns",
+      "name": "Returns",
+      "color": "#2dd4bf",
+      "wire": "torus",
+      "help": "Birthday-to-birthday and month-ahead slices.",
+      "moons": [
+        { "id": "r-solar", "name": "Year slice", "help": "One year window.", "first": "Return timestamp.", "stop": "Not a personality rewrite.", "tri": "Unproven", "basis": "Inference" },
+        { "id": "r-lunar", "name": "Month slice", "help": "One month window.", "first": "Return timestamp.", "stop": "Do not stack silent orbs.", "tri": "Unproven", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "relating",
+      "name": "Relating",
+      "color": "#f472b6",
+      "wire": "octa",
+      "help": "Two records together. Fit, not fusion, until you say so.",
+      "moons": [
+        { "id": "l-two", "name": "Two records", "help": "How two charts or files fit.", "first": "Both times honest.", "stop": "Do not invent the other side's facts.", "tri": "Unproven", "basis": "Evidence" },
+        { "id": "l-mid", "name": "Mid record", "help": "The relationship as its own chart, if you compute one.", "first": "Label the method.", "stop": "Null motion stays null.", "tri": "Unproven", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "progress",
+      "name": "Progress",
+      "color": "#c084fc",
+      "wire": "icosa",
+      "help": "How the base has grown. Symbolic time, labeled as such.",
+      "moons": [
+        { "id": "p-secondary", "name": "Secondary", "help": "Day-for-a-year class methods.", "first": "Name the key.", "stop": "Do not call it astronomy.", "tri": "Unproven", "basis": "Assumption" },
+        { "id": "p-contact", "name": "Contact search", "help": "When a progressed point meets a natal one.", "first": "Show the numeric orb.", "stop": "Hidden orbs are a Hold.", "tri": "Unproven", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "catalog",
+      "name": "Catalog",
+      "color": "#94a3b8",
+      "wire": "box",
+      "help": "Graph A lives here as a desk, not as extra planets.",
+      "moons": [
+        { "id": "c-aster", "name": "Small bodies", "help": "A large list.", "first": "Picker / table.", "stop": "Do not instance 10k unique wires.", "tri": "Supported", "basis": "Inference" },
+        { "id": "c-stars", "name": "Stars", "help": "A registry, cited.", "first": "Version the catalog.", "stop": "Membership is not an ephemeris.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "c-method", "name": "Methods", "help": "Named techniques.", "first": "One moon per method you will actually sit.", "stop": "A feature matrix is not a sitting.", "tri": "Unproven", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "notes",
+      "name": "Notes",
+      "color": "#7dd3fc",
+      "wire": "cylinder",
+      "help": "Device-local research notes. Personal stays personal.",
+      "moons": [
+        { "id": "o-local", "name": "Local notes", "help": "On this machine.", "first": "localStorage or your files.", "stop": "Do not paste secrets into a pack.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "o-next", "name": "Next record", "help": "One next page or question.", "first": "Write it.", "stop": "Not a manifesto.", "tri": "Unproven", "basis": "Inference" }
+      ]
+    },
+    {
+      "id": "gate",
+      "name": "Gate",
+      "color": "#f87171",
+      "wire": "tetra",
+      "help": "Astronomy vs interpretation. A person keeps the call.",
+      "moons": [
+        { "id": "g-split", "name": "Layer split", "help": "Numbers are astronomy. Meanings are interpretation.", "first": "Label both.", "stop": "Do not collapse them.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "g-sign", "name": "Sign", "help": "Human final call.", "first": "Claim card.", "stop": "The engine does not sign.", "tri": "Supported", "basis": "Evidence" },
+        { "id": "g-stop", "name": "Stop", "help": "Counsel, a records officer, or a sealed boundary.", "first": "Name the stop line.", "stop": "This desk does not certify.", "tri": "Supported", "basis": "Inference" }
+      ]
+    }
+  ]
+}

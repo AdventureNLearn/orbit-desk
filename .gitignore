@@ -1,0 +1,16 @@
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
+.dev.vars
+node_modules/
+.venv/
+__pycache__/
+.idea/
+.vscode/
+*.pem
+*.p12
+id_rsa
+credentials.json
+secrets.json
