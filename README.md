@@ -10,7 +10,9 @@ Sitting  (one sun + ≤8 fields)   the 3D world you fly
 Desk     (one card, one walk)    the work surface
 ```
 
-**Live local demo:** open `app/index.html` (see [START-HERE.md](START-HERE.md)).
+**Live demo:** https://adventurenlearn.github.io/orbit-desk/  
+**Repo:** https://github.com/AdventureNLearn/orbit-desk  
+**Local:** open `app/index.html` (see [START-HERE.md](START-HERE.md)).
 
 ## What this is
 
