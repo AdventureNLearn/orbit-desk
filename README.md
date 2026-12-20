@@ -1,6 +1,6 @@
 # Orbit Desk
 
-A small MIT kit that turns a **catalog of rooms** into a **traversable 3D sitting** with floating workdesks.
+A small source-available kit that turns a **catalog of rooms** into a **traversable 3D sitting** with floating workdesks.
 
 Use it when you already have documentation, skills, techniques, or research workstreams — and you want people to *walk* one focus at a time instead of drowning in a list.
 
@@ -91,4 +91,6 @@ See [`docs/11-COMPLEMENT.md`](docs/11-COMPLEMENT.md). The optional `astronomy-po
 
 ## License
 
-MIT. Three.js is also MIT (see `NOTICE`).
+[MITNC-1.0](LICENSE-MITNC) (LicenseRef-MITNC-1.0) for eligible original software. Historical MIT terms: [LICENSE](LICENSE). Three.js remains MIT (see `NOTICE`).
+
+MITNC-1.0 applies solely to eligible original software and technical tooling to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights and existing contributor MIT terms remain unaffected. Three.js, Moira, upstream materials, public catalog attribution, example astronomy data and third-party notices retain their existing rights and permissions. Confidential material is excluded. Existing astronomy disclaimers, evidence integrity, human verification, privacy and governance safeguards remain unchanged. This licensing-only exception does not authorize disclosure or deployment.
