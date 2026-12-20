@@ -1,5 +1,5 @@
 Orbit Desk
-MIT License — see LICENSE.
+Current scoped license: MITNC-1.0 — see LICENSE-MITNC. Historical MIT terms — see LICENSE.
 
 This kit includes Three.js (Copyright 2010-2025 Three.js Authors, MIT).
 See app/vendor/three.module.js header and app/vendor/NOTICE.txt.
@@ -11,3 +11,5 @@ Astronomy numbers in example packs are labeled examples, not JPL output.
 The `moira-public` pack maps public doors from https://moira-astro.com
 and https://github.com/TheDaniel166/moira (MIT). Positions, kernels, and
 residuals stay in that project. This sitting only sits with the catalog.
+
+MITNC-1.0 applies solely to eligible original software and technical tooling to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights and existing contributor MIT terms remain unaffected. Three.js, Moira, upstream materials, public catalog attribution, example astronomy data and third-party notices retain their existing rights and permissions. Confidential material is excluded. Existing astronomy disclaimers, evidence integrity, human verification, privacy and governance safeguards remain unchanged. This licensing-only exception does not authorize disclosure or deployment.
