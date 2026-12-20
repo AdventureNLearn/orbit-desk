@@ -5,3 +5,7 @@
 3. Keep `scripts/smoke.mjs` green.
 4. Public text stays plain. No operator skill brands in `app/`.
 5. MIT. By contributing you agree your patch is MIT-licensed.
+
+## Licensing scope
+
+MITNC-1.0 applies solely to eligible original software and technical tooling to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights and existing contributor MIT terms remain unaffected. Three.js, Moira, upstream materials, public catalog attribution, example astronomy data and third-party notices retain their existing rights and permissions. Confidential material is excluded. Existing astronomy disclaimers, evidence integrity, human verification, privacy and governance safeguards remain unchanged. This licensing-only exception does not authorize disclosure or deployment.
