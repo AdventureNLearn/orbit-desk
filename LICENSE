@@ -19,3 +19,7 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+## Current licensing scope
+
+MITNC-1.0 applies solely to eligible original software and technical tooling to the extent AdventureNLearn holds relicensing rights. Previously granted MIT rights and existing contributor MIT terms remain unaffected. Three.js, Moira, upstream materials, public catalog attribution, example astronomy data and third-party notices retain their existing rights and permissions. Confidential material is excluded. Existing astronomy disclaimers, evidence integrity, human verification, privacy and governance safeguards remain unchanged. This licensing-only exception does not authorize disclosure or deployment.
